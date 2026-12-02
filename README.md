@@ -1,5 +1,7 @@
 # DARKHEART
 
+DEMO URL: http://76.13.11.168:6464/arena.html
+
 Pixel-art, top-down, souls-like boss rush. One hit can kill you; every lethal thing is telegraphed.
 Design and roadmap: [docs/DESIGN.md](docs/DESIGN.md) - performance notes: [docs/PERF.md](docs/PERF.md).
 
